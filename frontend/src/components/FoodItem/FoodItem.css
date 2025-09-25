@@ -72,3 +72,18 @@
 .food-item-counter img{
     width: 30px;
 }
+
+
+.food-item{
+    transition: transform 0.3s ease;
+}
+
+.food-item:hover{
+    transform: scale(1.2);
+}
+
+
+.food-item-counter p {
+    min-width: 22px;
+    text-align: center;
+}

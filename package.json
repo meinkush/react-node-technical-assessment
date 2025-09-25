@@ -1,0 +1,18 @@
+{
+  "name": "react-node-technical-assessment",
+  "version": "1.0.0",
+  "description": "- Authentication Fixes Login: Return 401 Unauthorized if credentials are incorrect (currently returns 200 OK). Registration: Return 401 Unauthorized if the user already exists (currently returns 200 OK). - UI Enhancement Add a zoom-in effect on hover for each menu image. - Order UI Fix Ensure the “-” (minus) icon in the order section maintains a consistent position when the user interacts with it (e.g., when quantity changes).",
+  "homepage": "https://github.com/Horizen-Labs-Ninja-Dojo/React-Node-Technical-Assessment#readme",
+  "license": "ISC",
+  "scripts": {
+    "dev": "concurrently -n=frontend,admin,api -c=blue,blue.inverse,green \"npm run dev --workspace=frontend\" \"npm run dev --workspace=admin\" \"npm run server --workspace=backend\""
+  },
+  "workspaces": [
+    "admin",
+    "frontend",
+    "backend"
+  ],
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
